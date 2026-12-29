@@ -1,0 +1,13 @@
+name: Publish
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+jobs:
+  site:
+    uses: beingdb/beingdb-chatbot/.github/workflows/publish.yml@v0.3.0
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
