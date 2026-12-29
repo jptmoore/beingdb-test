@@ -1,0 +1,14 @@
+{
+  "title": "My chatbot",
+  "tagline": "Ask about video art",
+  "topic": "video artists and their works",
+  "greeting": "Hi! Ask me who made what.",
+  "placeholder": "Ask a question…",
+  "suggestions": ["Who created Tape Tape?", "What did George Barber create?"],
+  "examples": [
+    { "question": "Who created Absence of Satan?", "query": "find Artist\nwhere\n  created_by(absence_of_satan, Artist)" },
+    { "question": "What did Kevin Atherton make?", "query": "find Work\nwhere\n  created_by(Work, kevin_atherton)" },
+    { "question": "How many works are there?", "query": "find count(Work)\nwhere\n  created_by(Work, _)" },
+    { "question": "What price did Tape Tape sell for?", "unsupported": "No predicate records prices." }
+  ]
+}
