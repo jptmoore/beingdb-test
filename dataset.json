@@ -1,0 +1,8 @@
+{
+  "id": "my-facts",
+  "version": "1.0.0",
+  "title": "My facts",
+  "license": "CC-BY-4.0",
+  "attribution": "Your name",
+  "repository": "https://github.com/you/my-facts"
+}
